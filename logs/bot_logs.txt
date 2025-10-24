@@ -1,0 +1,520 @@
+[2025-10-24 00:43:59] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 00:49:17] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 00:49:17] INFO: Placing BUY order - BTCUSDT, 0.001 @ MARKET
+[2025-10-24 00:49:17] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+[2025-10-24 00:49:17] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 00:49:17] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761247157
+[2025-10-24 00:49:17] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 00:49:17] INFO: Placing SELL order - ETHUSDT, 0.01 @ LIMIT
+[2025-10-24 00:49:17] DEBUG: Order params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 2000.0, 'timeInForce': 'GTC'}
+[2025-10-24 00:49:17] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 00:49:17] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761247157
+[2025-10-24 00:49:18] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 00:54:30] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 00:54:32] INFO: Placing BUY order - BTCUSDT, 0.001 @ MARKET
+[2025-10-24 00:54:32] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+[2025-10-24 00:54:32] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 00:54:32] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761247472
+[2025-10-24 00:54:34] INFO: Placing SELL order - ETHUSDT, 0.05 @ LIMIT
+[2025-10-24 00:54:34] DEBUG: Order params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.05, 'price': 2100.0, 'timeInForce': 'GTC'}
+[2025-10-24 00:54:34] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 00:54:34] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761247474
+[2025-10-24 00:54:36] INFO: Placing BUY order - BTCUSDT, 0.001 @ MARKET
+[2025-10-24 00:54:36] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+[2025-10-24 00:54:36] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 00:54:36] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761247476
+[2025-10-24 00:54:36] INFO: Placing BUY order - ETHUSDT, 0.01 @ MARKET
+[2025-10-24 00:54:36] DEBUG: Order params: {'symbol': 'ETHUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+[2025-10-24 00:54:36] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 00:54:36] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761247476
+[2025-10-24 00:54:37] INFO: Placing BUY order - BNBUSDT, 0.1 @ MARKET
+[2025-10-24 00:54:37] DEBUG: Order params: {'symbol': 'BNBUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.1}
+[2025-10-24 00:54:37] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 00:54:37] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761247477
+[2025-10-24 10:55:05] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 10:55:05] INFO: Placing BUY order - BTCUSDT, 0.001 @ MARKET
+[2025-10-24 10:55:05] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+[2025-10-24 10:55:05] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 10:55:05] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761283505
+[2025-10-24 10:55:05] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 10:55:05] INFO: Placing SELL order - ETHUSDT, 0.01 @ LIMIT
+[2025-10-24 10:55:05] DEBUG: Order params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 2000.0, 'timeInForce': 'GTC'}
+[2025-10-24 10:55:05] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 10:55:05] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761283505
+[2025-10-24 10:55:06] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 10:56:04] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 10:56:51] INFO: Placing SELL order - BTCUSDT, 0.02 @ MARKET
+[2025-10-24 10:56:51] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'MARKET', 'quantity': 0.02}
+[2025-10-24 10:56:51] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 10:56:51] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761283611
+[2025-10-24 11:10:39] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:10:39] INFO: Placing BUY order - BTCUSDT, 0.001 @ MARKET
+[2025-10-24 11:10:39] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+[2025-10-24 11:10:39] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:10:39] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761284439
+[2025-10-24 11:10:39] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:10:39] INFO: Placing SELL order - ETHUSDT, 0.01 @ LIMIT
+[2025-10-24 11:10:39] DEBUG: Order params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 2000.0, 'timeInForce': 'GTC'}
+[2025-10-24 11:10:39] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:10:39] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761284439
+[2025-10-24 11:10:39] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:12:49] INFO: Market Order Request: BUY 0.01 BTCUSDT
+[2025-10-24 11:12:50] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:12:50] INFO: Placing BUY order - BTCUSDT, 0.01 @ MARKET
+[2025-10-24 11:12:50] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+[2025-10-24 11:12:50] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:12:50] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761284570
+[2025-10-24 11:12:50] INFO: Market order executed successfully - Order ID: 1761284570
+[2025-10-24 11:13:06] INFO: Limit Order Request: SELL 0.05 ETHUSDT @ 2100.0
+[2025-10-24 11:13:07] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:13:07] INFO: Placing SELL order - ETHUSDT, 0.05 @ LIMIT
+[2025-10-24 11:13:07] DEBUG: Order params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.05, 'price': 2100.0, 'timeInForce': 'GTC'}
+[2025-10-24 11:13:07] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:13:07] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761284587
+[2025-10-24 11:13:07] INFO: Limit order executed successfully - Order ID: 1761284587
+[2025-10-24 11:13:22] INFO: Stop-Limit Order Request: BUY 0.01 BTCUSDT Stop@49000.0 Limit@49500.0
+[2025-10-24 11:13:22] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:13:22] INFO: Test mode: Simulating stop-limit order
+[2025-10-24 11:13:22] INFO: SIMULATION SUCCESS: Stop-Limit order simulated. ID: 3098419996
+[2025-10-24 11:13:35] INFO: OCO Order Request: SELL 0.01 BTCUSDT TP@52000.0 SL@48000.0/47500.0
+[2025-10-24 11:13:35] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:13:35] INFO: Test mode: Simulating OCO order
+[2025-10-24 11:13:35] INFO: SIMULATION SUCCESS: OCO order simulated. List ID: 2631511703
+[2025-10-24 11:13:47] INFO: TWAP Strategy: BUY 0.1 BTCUSDT split into 5 orders over 50s
+[2025-10-24 11:13:48] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:13:48] INFO: Order size: 0.02 per order
+[2025-10-24 11:13:48] INFO: Executing TWAP order 1/5
+[2025-10-24 11:13:48] INFO: Placing BUY order - BTCUSDT, 0.02 @ MARKET
+[2025-10-24 11:13:48] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.02}
+[2025-10-24 11:13:48] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:13:48] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761284628
+[2025-10-24 11:13:48] INFO: TWAP order 1/5 executed - Order ID: 1761284628
+[2025-10-24 11:13:48] INFO: Waiting 10s until next order...
+[2025-10-24 11:13:58] INFO: Executing TWAP order 2/5
+[2025-10-24 11:13:58] INFO: Placing BUY order - BTCUSDT, 0.02 @ MARKET
+[2025-10-24 11:13:58] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.02}
+[2025-10-24 11:13:58] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:13:58] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761284638
+[2025-10-24 11:13:58] INFO: TWAP order 2/5 executed - Order ID: 1761284638
+[2025-10-24 11:13:58] INFO: Waiting 10s until next order...
+[2025-10-24 11:14:08] INFO: Executing TWAP order 3/5
+[2025-10-24 11:14:08] INFO: Placing BUY order - BTCUSDT, 0.02 @ MARKET
+[2025-10-24 11:14:08] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.02}
+[2025-10-24 11:14:08] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:14:08] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761284648
+[2025-10-24 11:14:08] INFO: TWAP order 3/5 executed - Order ID: 1761284648
+[2025-10-24 11:14:08] INFO: Waiting 10s until next order...
+[2025-10-24 11:14:18] INFO: Executing TWAP order 4/5
+[2025-10-24 11:14:18] INFO: Placing BUY order - BTCUSDT, 0.02 @ MARKET
+[2025-10-24 11:14:18] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.02}
+[2025-10-24 11:14:18] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:14:18] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761284658
+[2025-10-24 11:14:18] INFO: TWAP order 4/5 executed - Order ID: 1761284658
+[2025-10-24 11:14:18] INFO: Waiting 10s until next order...
+[2025-10-24 11:14:28] INFO: Executing TWAP order 5/5
+[2025-10-24 11:14:28] INFO: Placing BUY order - BTCUSDT, 0.02 @ MARKET
+[2025-10-24 11:14:28] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.02}
+[2025-10-24 11:14:28] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:14:28] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761284668
+[2025-10-24 11:14:28] INFO: TWAP order 5/5 executed - Order ID: 1761284668
+[2025-10-24 11:14:28] INFO: TWAP strategy completed - 5/5 orders successful in 40.0s
+[2025-10-24 11:14:44] INFO: Grid Strategy: BTCUSDT range 45000.0-55000.0 with 10 grids, 0.01 per grid
+[2025-10-24 11:14:44] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:14:44] INFO: Grid spacing: 1111.111111111111
+[2025-10-24 11:14:44] INFO: Grid levels: [45000.0, 46111.11111111111, 47222.22222222222, 48333.333333333336, 49444.444444444445, 50555.555555555555, 51666.666666666664, 52777.77777777778, 53888.88888888889, 55000.0]
+[2025-10-24 11:14:44] INFO: Placing BUY order at grid level 1: 45000.0
+[2025-10-24 11:14:44] INFO: Placing BUY order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 11:14:44] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.01, 'price': 45000.0, 'timeInForce': 'GTC'}
+[2025-10-24 11:14:44] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:14:44] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761284684
+[2025-10-24 11:14:44] INFO: Placing BUY order at grid level 2: 46111.11111111111
+[2025-10-24 11:14:44] INFO: Placing BUY order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 11:14:44] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.01, 'price': 46111.11111111111, 'timeInForce': 'GTC'}
+[2025-10-24 11:14:44] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:14:44] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761284684
+[2025-10-24 11:14:44] INFO: Placing BUY order at grid level 3: 47222.22222222222
+[2025-10-24 11:14:44] INFO: Placing BUY order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 11:14:44] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.01, 'price': 47222.22222222222, 'timeInForce': 'GTC'}
+[2025-10-24 11:14:44] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:14:44] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761284684
+[2025-10-24 11:14:44] INFO: Placing BUY order at grid level 4: 48333.333333333336
+[2025-10-24 11:14:44] INFO: Placing BUY order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 11:14:44] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.01, 'price': 48333.333333333336, 'timeInForce': 'GTC'}
+[2025-10-24 11:14:44] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:14:44] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761284684
+[2025-10-24 11:14:44] INFO: Placing BUY order at grid level 5: 49444.444444444445
+[2025-10-24 11:14:44] INFO: Placing BUY order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 11:14:44] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.01, 'price': 49444.444444444445, 'timeInForce': 'GTC'}
+[2025-10-24 11:14:44] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:14:44] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761284684
+[2025-10-24 11:14:44] INFO: Placing SELL order at grid level 6: 50555.555555555555
+[2025-10-24 11:14:44] INFO: Placing SELL order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 11:14:44] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 50555.555555555555, 'timeInForce': 'GTC'}
+[2025-10-24 11:14:44] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:14:44] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761284684
+[2025-10-24 11:14:44] INFO: Placing SELL order at grid level 7: 51666.666666666664
+[2025-10-24 11:14:44] INFO: Placing SELL order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 11:14:44] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 51666.666666666664, 'timeInForce': 'GTC'}
+[2025-10-24 11:14:44] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:14:44] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761284684
+[2025-10-24 11:14:44] INFO: Placing SELL order at grid level 8: 52777.77777777778
+[2025-10-24 11:14:44] INFO: Placing SELL order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 11:14:44] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 52777.77777777778, 'timeInForce': 'GTC'}
+[2025-10-24 11:14:44] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:14:44] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761284684
+[2025-10-24 11:14:44] INFO: Placing SELL order at grid level 9: 53888.88888888889
+[2025-10-24 11:14:44] INFO: Placing SELL order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 11:14:44] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 53888.88888888889, 'timeInForce': 'GTC'}
+[2025-10-24 11:14:44] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:14:44] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761284684
+[2025-10-24 11:14:44] INFO: Placing SELL order at grid level 10: 55000.0
+[2025-10-24 11:14:44] INFO: Placing SELL order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 11:14:44] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 55000.0, 'timeInForce': 'GTC'}
+[2025-10-24 11:14:44] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:14:44] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761284684
+[2025-10-24 11:14:44] INFO: Grid strategy setup complete - 5 buy orders, 5 sell orders
+[2025-10-24 11:39:20] INFO: Market Order Request: BUY 0.01 BTCUSDT
+[2025-10-24 11:39:20] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:39:20] INFO: Placing BUY order - BTCUSDT, 0.01 @ MARKET
+[2025-10-24 11:39:20] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+[2025-10-24 11:39:20] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:39:20] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286160
+[2025-10-24 11:39:20] INFO: Market order success - ID: 1761286160
+[2025-10-24 11:39:56] INFO: Stop-Limit: BUY 0.01 BTCUSDT Stop@49000.0 Limit@49500.0
+[2025-10-24 11:39:56] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:39:56] INFO: Test mode: Simulating stop-limit order
+[2025-10-24 11:39:56] INFO: Stop-Limit simulated. ID: 2046874936
+[2025-10-24 11:40:11] INFO: TWAP: BUY 0.1 BTCUSDT in 3 orders over 15s
+[2025-10-24 11:40:11] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:40:11] INFO: Order size: 0.03333333333333333 per order
+[2025-10-24 11:40:11] INFO: Executing TWAP order 1/3
+[2025-10-24 11:40:11] INFO: Placing BUY order - BTCUSDT, 0.03333333333333333 @ MARKET
+[2025-10-24 11:40:11] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.03333333333333333}
+[2025-10-24 11:40:11] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:40:11] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286211
+[2025-10-24 11:40:11] INFO: TWAP order 1/3 done - ID: 1761286211
+[2025-10-24 11:40:11] INFO: Waiting 5s...
+[2025-10-24 11:40:16] INFO: Executing TWAP order 2/3
+[2025-10-24 11:40:16] INFO: Placing BUY order - BTCUSDT, 0.03333333333333333 @ MARKET
+[2025-10-24 11:40:16] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.03333333333333333}
+[2025-10-24 11:40:16] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:40:16] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286216
+[2025-10-24 11:40:16] INFO: TWAP order 2/3 done - ID: 1761286216
+[2025-10-24 11:40:16] INFO: Waiting 5s...
+[2025-10-24 11:40:21] INFO: Executing TWAP order 3/3
+[2025-10-24 11:40:21] INFO: Placing BUY order - BTCUSDT, 0.03333333333333333 @ MARKET
+[2025-10-24 11:40:21] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.03333333333333333}
+[2025-10-24 11:40:21] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:40:21] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286221
+[2025-10-24 11:40:21] INFO: TWAP order 3/3 done - ID: 1761286221
+[2025-10-24 11:40:21] INFO: TWAP done - 3/3 successful in 10.0s
+[2025-10-24 11:45:53] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:45:53] INFO: Placing BUY order - BTCUSDT, 0.001 @ MARKET
+[2025-10-24 11:45:53] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+[2025-10-24 11:45:53] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:45:53] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286553
+[2025-10-24 11:45:53] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:45:53] INFO: Placing SELL order - ETHUSDT, 0.01 @ LIMIT
+[2025-10-24 11:45:53] DEBUG: Order params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 2000.0, 'timeInForce': 'GTC'}
+[2025-10-24 11:45:53] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:45:53] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286553
+[2025-10-24 11:45:53] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:46:22] INFO: Market Order Request: BUY 0.01 BTCUSDT
+[2025-10-24 11:46:22] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:46:22] INFO: Placing BUY order - BTCUSDT, 0.01 @ MARKET
+[2025-10-24 11:46:22] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+[2025-10-24 11:46:22] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:46:22] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286582
+[2025-10-24 11:46:22] INFO: Market order success - ID: 1761286582
+[2025-10-24 11:46:53] INFO: OCO: SELL 0.01 BTCUSDT TP@52000.0 SL@48000.0/47500.0
+[2025-10-24 11:46:53] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:46:53] INFO: Test mode: Simulating OCO order
+[2025-10-24 11:46:53] INFO: OCO simulated. List ID: 669947399
+[2025-10-24 11:47:36] INFO: Market Order Request: BUY 0.01 BTCUSDT
+[2025-10-24 11:47:37] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:47:37] INFO: Placing BUY order - BTCUSDT, 0.01 @ MARKET
+[2025-10-24 11:47:37] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+[2025-10-24 11:47:37] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:47:37] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286657
+[2025-10-24 11:47:37] INFO: Market order success - ID: 1761286657
+[2025-10-24 11:47:49] INFO: Limit Order: SELL 0.05 ETHUSDT @ 2100.0
+[2025-10-24 11:47:49] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:47:49] INFO: Placing SELL order - ETHUSDT, 0.05 @ LIMIT
+[2025-10-24 11:47:49] DEBUG: Order params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.05, 'price': 2100.0, 'timeInForce': 'GTC'}
+[2025-10-24 11:47:49] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:47:49] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286669
+[2025-10-24 11:47:49] INFO: Limit order success - ID: 1761286669
+[2025-10-24 11:49:51] INFO: Stop-Limit: BUY 0.01 BTCUSDT Stop@49000.0 Limit@49500.0
+[2025-10-24 11:49:51] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:49:51] INFO: Test mode: Simulating stop-limit order
+[2025-10-24 11:49:51] INFO: Stop-Limit simulated. ID: 2533353505
+[2025-10-24 11:50:02] INFO: OCO: SELL 0.01 BTCUSDT TP@52000.0 SL@48000.0/47500.0
+[2025-10-24 11:50:02] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:50:02] INFO: Test mode: Simulating OCO order
+[2025-10-24 11:50:02] INFO: OCO simulated. List ID: 1754370689
+[2025-10-24 11:50:11] INFO: TWAP: BUY 0.1 BTCUSDT in 3 orders over 15s
+[2025-10-24 11:50:12] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:50:12] INFO: Order size: 0.03333333333333333 per order
+[2025-10-24 11:50:12] INFO: Executing TWAP order 1/3
+[2025-10-24 11:50:12] INFO: Placing BUY order - BTCUSDT, 0.03333333333333333 @ MARKET
+[2025-10-24 11:50:12] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.03333333333333333}
+[2025-10-24 11:50:12] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:50:12] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286812
+[2025-10-24 11:50:12] INFO: TWAP order 1/3 done - ID: 1761286812
+[2025-10-24 11:50:12] INFO: Waiting 5s...
+[2025-10-24 11:50:17] INFO: Executing TWAP order 2/3
+[2025-10-24 11:50:17] INFO: Placing BUY order - BTCUSDT, 0.03333333333333333 @ MARKET
+[2025-10-24 11:50:17] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.03333333333333333}
+[2025-10-24 11:50:17] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:50:17] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286817
+[2025-10-24 11:50:17] INFO: TWAP order 2/3 done - ID: 1761286817
+[2025-10-24 11:50:17] INFO: Waiting 5s...
+[2025-10-24 11:50:22] INFO: Executing TWAP order 3/3
+[2025-10-24 11:50:22] INFO: Placing BUY order - BTCUSDT, 0.03333333333333333 @ MARKET
+[2025-10-24 11:50:22] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.03333333333333333}
+[2025-10-24 11:50:22] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:50:22] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286822
+[2025-10-24 11:50:22] INFO: TWAP order 3/3 done - ID: 1761286822
+[2025-10-24 11:50:22] INFO: TWAP done - 3/3 successful in 10.0s
+[2025-10-24 11:50:33] INFO: Grid: BTCUSDT range 45000.0-55000.0 with 10 grids, 0.01 per grid
+[2025-10-24 11:50:34] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:50:34] INFO: Grid spacing: 1111.111111111111
+[2025-10-24 11:50:34] INFO: Grid levels: [45000.0, 46111.11111111111, 47222.22222222222, 48333.333333333336, 49444.444444444445, 50555.555555555555, 51666.666666666664, 52777.77777777778, 53888.88888888889, 55000.0]
+[2025-10-24 11:50:34] INFO: Placing BUY at grid 1: 45000.0
+[2025-10-24 11:50:34] INFO: Placing BUY order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 11:50:34] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.01, 'price': 45000.0, 'timeInForce': 'GTC'}
+[2025-10-24 11:50:34] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:50:34] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286834
+[2025-10-24 11:50:34] INFO: Placing BUY at grid 2: 46111.11111111111
+[2025-10-24 11:50:34] INFO: Placing BUY order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 11:50:34] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.01, 'price': 46111.11111111111, 'timeInForce': 'GTC'}
+[2025-10-24 11:50:34] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:50:34] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286834
+[2025-10-24 11:50:34] INFO: Placing BUY at grid 3: 47222.22222222222
+[2025-10-24 11:50:34] INFO: Placing BUY order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 11:50:34] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.01, 'price': 47222.22222222222, 'timeInForce': 'GTC'}
+[2025-10-24 11:50:34] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:50:34] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286834
+[2025-10-24 11:50:34] INFO: Placing BUY at grid 4: 48333.333333333336
+[2025-10-24 11:50:34] INFO: Placing BUY order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 11:50:34] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.01, 'price': 48333.333333333336, 'timeInForce': 'GTC'}
+[2025-10-24 11:50:34] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:50:34] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286834
+[2025-10-24 11:50:34] INFO: Placing BUY at grid 5: 49444.444444444445
+[2025-10-24 11:50:34] INFO: Placing BUY order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 11:50:34] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.01, 'price': 49444.444444444445, 'timeInForce': 'GTC'}
+[2025-10-24 11:50:34] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:50:34] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286834
+[2025-10-24 11:50:34] INFO: Placing SELL at grid 6: 50555.555555555555
+[2025-10-24 11:50:34] INFO: Placing SELL order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 11:50:34] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 50555.555555555555, 'timeInForce': 'GTC'}
+[2025-10-24 11:50:34] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:50:34] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286834
+[2025-10-24 11:50:34] INFO: Placing SELL at grid 7: 51666.666666666664
+[2025-10-24 11:50:34] INFO: Placing SELL order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 11:50:34] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 51666.666666666664, 'timeInForce': 'GTC'}
+[2025-10-24 11:50:34] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:50:34] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286834
+[2025-10-24 11:50:34] INFO: Placing SELL at grid 8: 52777.77777777778
+[2025-10-24 11:50:34] INFO: Placing SELL order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 11:50:34] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 52777.77777777778, 'timeInForce': 'GTC'}
+[2025-10-24 11:50:34] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:50:34] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286834
+[2025-10-24 11:50:34] INFO: Placing SELL at grid 9: 53888.88888888889
+[2025-10-24 11:50:34] INFO: Placing SELL order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 11:50:34] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 53888.88888888889, 'timeInForce': 'GTC'}
+[2025-10-24 11:50:34] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:50:34] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286834
+[2025-10-24 11:50:34] INFO: Placing SELL at grid 10: 55000.0
+[2025-10-24 11:50:34] INFO: Placing SELL order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 11:50:34] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 55000.0, 'timeInForce': 'GTC'}
+[2025-10-24 11:50:34] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:50:34] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286834
+[2025-10-24 11:50:34] INFO: Grid done - 5 buy, 5 sell orders
+[2025-10-24 11:50:43] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:50:43] INFO: Placing BUY order - BTCUSDT, 0.001 @ MARKET
+[2025-10-24 11:50:43] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+[2025-10-24 11:50:43] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:50:43] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286843
+[2025-10-24 11:50:44] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:50:44] INFO: Placing SELL order - ETHUSDT, 0.01 @ LIMIT
+[2025-10-24 11:50:44] DEBUG: Order params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 2000.0, 'timeInForce': 'GTC'}
+[2025-10-24 11:50:44] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:50:44] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286844
+[2025-10-24 11:50:44] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:52:22] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:52:22] INFO: Placing BUY order - BTCUSDT, 0.001 @ MARKET
+[2025-10-24 11:52:22] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+[2025-10-24 11:52:22] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:52:22] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286942
+[2025-10-24 11:52:22] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 11:52:22] INFO: Placing SELL order - ETHUSDT, 0.01 @ LIMIT
+[2025-10-24 11:52:22] DEBUG: Order params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 2000.0, 'timeInForce': 'GTC'}
+[2025-10-24 11:52:22] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 11:52:22] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761286942
+[2025-10-24 11:52:22] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 12:08:56] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 12:08:56] INFO: Placing BUY order - BTCUSDT, 0.001 @ MARKET
+[2025-10-24 12:08:56] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+[2025-10-24 12:08:56] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:08:56] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761287936
+[2025-10-24 12:08:56] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 12:08:56] INFO: Placing SELL order - ETHUSDT, 0.01 @ LIMIT
+[2025-10-24 12:08:56] DEBUG: Order params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 2000.0, 'timeInForce': 'GTC'}
+[2025-10-24 12:08:56] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:08:56] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761287936
+[2025-10-24 12:08:57] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 12:10:25] INFO: Market Order Request: BUY 0.01 BTCUSDT
+[2025-10-24 12:10:26] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 12:10:26] INFO: Placing BUY order - BTCUSDT, 0.01 @ MARKET
+[2025-10-24 12:10:26] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+[2025-10-24 12:10:26] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:10:26] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761288026
+[2025-10-24 12:10:26] INFO: Market order success - ID: 1761288026
+[2025-10-24 12:11:35] INFO: Limit Order: SELL 0.05 ETHUSDT @ 2100.0
+[2025-10-24 12:11:36] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 12:11:36] INFO: Placing SELL order - ETHUSDT, 0.05 @ LIMIT
+[2025-10-24 12:11:36] DEBUG: Order params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.05, 'price': 2100.0, 'timeInForce': 'GTC'}
+[2025-10-24 12:11:36] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:11:36] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761288096
+[2025-10-24 12:11:36] INFO: Limit order success - ID: 1761288096
+[2025-10-24 12:12:36] INFO: Stop-Limit: BUY 0.01 BTCUSDT Stop@49000.0 Limit@49500.0
+[2025-10-24 12:12:37] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 12:12:37] INFO: Test mode: Simulating stop-limit order
+[2025-10-24 12:12:37] INFO: Stop-Limit simulated. ID: 1695463288
+[2025-10-24 12:13:33] INFO: OCO: SELL 0.01 BTCUSDT TP@52000.0 SL@48000.0/47500.0
+[2025-10-24 12:13:34] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 12:13:34] INFO: Test mode: Simulating OCO order
+[2025-10-24 12:13:34] INFO: OCO simulated. List ID: 2425133540
+[2025-10-24 12:14:33] INFO: TWAP: BUY 0.1 BTCUSDT in 5 orders over 25s
+[2025-10-24 12:14:33] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 12:14:33] INFO: Order size: 0.02 per order
+[2025-10-24 12:14:33] INFO: Executing TWAP order 1/5
+[2025-10-24 12:14:33] INFO: Placing BUY order - BTCUSDT, 0.02 @ MARKET
+[2025-10-24 12:14:33] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.02}
+[2025-10-24 12:14:33] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:14:33] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761288273
+[2025-10-24 12:14:33] INFO: TWAP order 1/5 done - ID: 1761288273
+[2025-10-24 12:14:33] INFO: Waiting 5s...
+[2025-10-24 12:14:38] INFO: Executing TWAP order 2/5
+[2025-10-24 12:14:38] INFO: Placing BUY order - BTCUSDT, 0.02 @ MARKET
+[2025-10-24 12:14:38] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.02}
+[2025-10-24 12:14:38] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:14:38] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761288278
+[2025-10-24 12:14:38] INFO: TWAP order 2/5 done - ID: 1761288278
+[2025-10-24 12:14:38] INFO: Waiting 5s...
+[2025-10-24 12:14:43] INFO: Executing TWAP order 3/5
+[2025-10-24 12:14:43] INFO: Placing BUY order - BTCUSDT, 0.02 @ MARKET
+[2025-10-24 12:14:43] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.02}
+[2025-10-24 12:14:43] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:14:43] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761288283
+[2025-10-24 12:14:43] INFO: TWAP order 3/5 done - ID: 1761288283
+[2025-10-24 12:14:43] INFO: Waiting 5s...
+[2025-10-24 12:14:48] INFO: Executing TWAP order 4/5
+[2025-10-24 12:14:48] INFO: Placing BUY order - BTCUSDT, 0.02 @ MARKET
+[2025-10-24 12:14:48] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.02}
+[2025-10-24 12:14:48] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:14:48] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761288288
+[2025-10-24 12:14:48] INFO: TWAP order 4/5 done - ID: 1761288288
+[2025-10-24 12:14:48] INFO: Waiting 5s...
+[2025-10-24 12:14:53] INFO: Executing TWAP order 5/5
+[2025-10-24 12:14:53] INFO: Placing BUY order - BTCUSDT, 0.02 @ MARKET
+[2025-10-24 12:14:53] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.02}
+[2025-10-24 12:14:53] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:14:53] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761288293
+[2025-10-24 12:14:53] INFO: TWAP order 5/5 done - ID: 1761288293
+[2025-10-24 12:14:53] INFO: TWAP done - 5/5 successful in 20.0s
+[2025-10-24 12:17:12] INFO: Grid: BTCUSDT range 45000.0-55000.0 with 10 grids, 0.01 per grid
+[2025-10-24 12:17:12] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 12:17:12] INFO: Grid spacing: 1111.111111111111
+[2025-10-24 12:17:12] INFO: Grid levels: [45000.0, 46111.11111111111, 47222.22222222222, 48333.333333333336, 49444.444444444445, 50555.555555555555, 51666.666666666664, 52777.77777777778, 53888.88888888889, 55000.0]
+[2025-10-24 12:17:12] INFO: Placing BUY at grid 1: 45000.0
+[2025-10-24 12:17:12] INFO: Placing BUY order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 12:17:12] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.01, 'price': 45000.0, 'timeInForce': 'GTC'}
+[2025-10-24 12:17:12] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:17:12] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761288432
+[2025-10-24 12:17:12] INFO: Placing BUY at grid 2: 46111.11111111111
+[2025-10-24 12:17:12] INFO: Placing BUY order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 12:17:12] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.01, 'price': 46111.11111111111, 'timeInForce': 'GTC'}
+[2025-10-24 12:17:12] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:17:12] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761288432
+[2025-10-24 12:17:12] INFO: Placing BUY at grid 3: 47222.22222222222
+[2025-10-24 12:17:12] INFO: Placing BUY order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 12:17:12] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.01, 'price': 47222.22222222222, 'timeInForce': 'GTC'}
+[2025-10-24 12:17:12] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:17:12] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761288432
+[2025-10-24 12:17:12] INFO: Placing BUY at grid 4: 48333.333333333336
+[2025-10-24 12:17:12] INFO: Placing BUY order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 12:17:12] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.01, 'price': 48333.333333333336, 'timeInForce': 'GTC'}
+[2025-10-24 12:17:12] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:17:12] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761288432
+[2025-10-24 12:17:12] INFO: Placing BUY at grid 5: 49444.444444444445
+[2025-10-24 12:17:12] INFO: Placing BUY order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 12:17:12] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.01, 'price': 49444.444444444445, 'timeInForce': 'GTC'}
+[2025-10-24 12:17:12] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:17:12] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761288432
+[2025-10-24 12:17:12] INFO: Placing SELL at grid 6: 50555.555555555555
+[2025-10-24 12:17:12] INFO: Placing SELL order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 12:17:12] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 50555.555555555555, 'timeInForce': 'GTC'}
+[2025-10-24 12:17:12] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:17:12] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761288432
+[2025-10-24 12:17:12] INFO: Placing SELL at grid 7: 51666.666666666664
+[2025-10-24 12:17:12] INFO: Placing SELL order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 12:17:12] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 51666.666666666664, 'timeInForce': 'GTC'}
+[2025-10-24 12:17:12] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:17:12] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761288432
+[2025-10-24 12:17:12] INFO: Placing SELL at grid 8: 52777.77777777778
+[2025-10-24 12:17:12] INFO: Placing SELL order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 12:17:12] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 52777.77777777778, 'timeInForce': 'GTC'}
+[2025-10-24 12:17:12] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:17:12] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761288432
+[2025-10-24 12:17:12] INFO: Placing SELL at grid 9: 53888.88888888889
+[2025-10-24 12:17:12] INFO: Placing SELL order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 12:17:12] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 53888.88888888889, 'timeInForce': 'GTC'}
+[2025-10-24 12:17:12] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:17:12] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761288432
+[2025-10-24 12:17:12] INFO: Placing SELL at grid 10: 55000.0
+[2025-10-24 12:17:12] INFO: Placing SELL order - BTCUSDT, 0.01 @ LIMIT
+[2025-10-24 12:17:12] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 55000.0, 'timeInForce': 'GTC'}
+[2025-10-24 12:17:12] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:17:12] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761288432
+[2025-10-24 12:17:12] INFO: Grid done - 5 buy, 5 sell orders
+[2025-10-24 12:25:44] INFO: Market Order Request: BUY 0.01 BTCUSDT
+[2025-10-24 12:25:44] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 12:25:44] INFO: Placing BUY order - BTCUSDT, 0.01 @ MARKET
+[2025-10-24 12:25:44] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+[2025-10-24 12:25:44] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:25:44] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761288944
+[2025-10-24 12:25:44] INFO: Market order success - ID: 1761288944
+[2025-10-24 12:28:38] INFO: Stop-Limit: BUY 0.01 BTCUSDT Stop@49000.0 Limit@49500.0
+[2025-10-24 12:28:39] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 12:28:39] INFO: Test mode: Simulating stop-limit order
+[2025-10-24 12:28:39] INFO: Stop-Limit simulated. ID: 2497128956
+[2025-10-24 12:28:59] INFO: OCO: SELL 0.01 BTCUSDT TP@52000.0 SL@48000.0/47500.0
+[2025-10-24 12:29:00] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 12:29:00] INFO: Test mode: Simulating OCO order
+[2025-10-24 12:29:00] INFO: OCO simulated. List ID: 3601695549
+[2025-10-24 12:29:15] INFO: TWAP: BUY 0.1 BTCUSDT in 3 orders over 9s
+[2025-10-24 12:29:15] INFO: Initialized BasicBot (testnet=True)
+[2025-10-24 12:29:15] INFO: Order size: 0.03333333333333333 per order
+[2025-10-24 12:29:15] INFO: Executing TWAP order 1/3
+[2025-10-24 12:29:15] INFO: Placing BUY order - BTCUSDT, 0.03333333333333333 @ MARKET
+[2025-10-24 12:29:15] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.03333333333333333}
+[2025-10-24 12:29:15] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:29:15] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761289155
+[2025-10-24 12:29:15] INFO: TWAP order 1/3 done - ID: 1761289155
+[2025-10-24 12:29:15] INFO: Waiting 3s...
+[2025-10-24 12:29:18] INFO: Executing TWAP order 2/3
+[2025-10-24 12:29:18] INFO: Placing BUY order - BTCUSDT, 0.03333333333333333 @ MARKET
+[2025-10-24 12:29:18] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.03333333333333333}
+[2025-10-24 12:29:18] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:29:18] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761289158
+[2025-10-24 12:29:18] INFO: TWAP order 2/3 done - ID: 1761289158
+[2025-10-24 12:29:18] INFO: Waiting 3s...
+[2025-10-24 12:29:21] INFO: Executing TWAP order 3/3
+[2025-10-24 12:29:21] INFO: Placing BUY order - BTCUSDT, 0.03333333333333333 @ MARKET
+[2025-10-24 12:29:21] DEBUG: Order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.03333333333333333}
+[2025-10-24 12:29:21] INFO: Test mode enabled: simulating order (no on-chain action)
+[2025-10-24 12:29:21] INFO: SIMULATION SUCCESS: Order simulated. ID: 1761289161
+[2025-10-24 12:29:21] INFO: TWAP order 3/3 done - ID: 1761289161
+[2025-10-24 12:29:21] INFO: TWAP done - 3/3 successful in 6.0s
